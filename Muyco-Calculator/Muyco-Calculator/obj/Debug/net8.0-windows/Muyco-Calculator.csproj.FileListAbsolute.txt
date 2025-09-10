@@ -1,0 +1,16 @@
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\bin\Debug\net8.0-windows\Muyco-Calculator.exe
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\bin\Debug\net8.0-windows\Muyco-Calculator.deps.json
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\bin\Debug\net8.0-windows\Muyco-Calculator.runtimeconfig.json
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\bin\Debug\net8.0-windows\Muyco-Calculator.dll
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\bin\Debug\net8.0-windows\Muyco-Calculator.pdb
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\obj\Debug\net8.0-windows\Muyco_Calculator.Form1.resources
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\obj\Debug\net8.0-windows\Muyco-Calculator.csproj.GenerateResource.cache
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\obj\Debug\net8.0-windows\Muyco-Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\obj\Debug\net8.0-windows\Muyco-Calculator.AssemblyInfoInputs.cache
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\obj\Debug\net8.0-windows\Muyco-Calculator.AssemblyInfo.cs
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\obj\Debug\net8.0-windows\Muyco-Calculator.csproj.CoreCompileInputs.cache
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\obj\Debug\net8.0-windows\Muyco-Calculator.dll
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\obj\Debug\net8.0-windows\refint\Muyco-Calculator.dll
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\obj\Debug\net8.0-windows\Muyco-Calculator.pdb
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\obj\Debug\net8.0-windows\Muyco-Calculator.genruntimeconfig.cache
+C:\Users\kmuyc\OneDrive\Desktop\Muyco-Calculator\Muyco-Calculator\obj\Debug\net8.0-windows\ref\Muyco-Calculator.dll
